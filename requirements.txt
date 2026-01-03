@@ -1,0 +1,39 @@
+# AWS SDK for Python to interact with AWS services
+boto3==1.40.64           
+
+# PDF and document processing
+pymupdf==1.26.5          
+
+ # Loads environment variables from .env files
+python-dotenv==1.2.1    
+
+# Web framework and server
+fastapi==0.120.4         # Modern, fast API framework for Python
+uvicorn==0.38.0          # ASGI server for running FastAPI applications
+python-multipart==0.0.20 # Parser for multipart form data in FastAPI
+
+
+# Monitoring and observability
+prometheus-fastapi-instrumentator==7.1.0  # Prometheus metrics middleware for FastAPI
+elastic-apm==6.24.1 # Elastic APM agent for FastAPI/Starlette
+psutil==5.9.8  # for Elastic APM CPU metrics
+
+# Rate limiting
+slowapi==0.1.9  # Lightweight rate limiting for FastAPI/Starlette via limits
+
+# Retry and resilience
+tenacity==9.1.2  # Configurable retry/backoff utility for wrapping callables
+
+# Search and analytics
+elasticsearch==8.10.0  # Official Python client for Elasticsearch REST APIs
+
+# File validation and sanitization
+python-magic-bin==0.4.14  # MIME type detection from file content (Windows-compatible)
+Pillow==10.0.0  # Image validation and re-encoding to strip metadata
+
+# Testing
+pytest==8.3.4  # Testing framework
+pytest-asyncio==0.24.0  # Async test support
+pytest-cov==5.0.0  # Coverage reporting
+httpx==0.27.2  # HTTP client for testing FastAPI
+
